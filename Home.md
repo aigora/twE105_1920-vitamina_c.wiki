@@ -12,9 +12,9 @@ Como la función de pedir contraseña , la cual se basa en introducir simplement
 
 **-Función Binario_a_Decimal**:(Como su propio nombre indica es una función que pasa de binario a decimal)
 
-**-Funcion Pasa_char_a_ascii(Mediante un bucle pasamos los caracteres a su correspondiente valor en ascii.)
+****-Funcion Pasa_char_a_ascii(Mediante un bucle pasamos los caracteres a su correspondiente valor en ascii.)
 
-**-Funcion desplazamiento(Es la función mas importante de nuestro desencriptador,la magia de esta función es la base de el funcionamiento de nuestro proyecto).
+****-Funcion_desplazamiento(Es la función mas importante de nuestro desencriptador,la magia de esta función es la base de el funcionamiento de nuestro proyecto).
 
 
 
