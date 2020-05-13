@@ -2,7 +2,7 @@
 # Funciones 
 ***
 Una parte fundamental de nuestro proyecto se basa en las funciones , ya que , a la hora de trabajar con un programa informático el uso de las funciones agiliza mucho tanto la parte productiva per se, así como la parte de mantenimiento a la hora de depurar errores.
-# # Funciones básicas 
+##  Funciones básicas 
 Como la función de pedir contraseña , la cual se basa en introducir simplemente la contraseña para que el programa comience.
  
 //En nuestro programa diferenciamos , primero las funciones que se encargan de encriptar ;
