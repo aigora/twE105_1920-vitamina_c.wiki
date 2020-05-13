@@ -5,8 +5,8 @@ Una parte fundamental de nuestro proyecto se basa en las funciones , ya que , a 
 ##  Funciones básicas 
 Como la función de pedir contraseña , la cual se basa en introducir simplemente la contraseña para que el programa comience.
  
-//En nuestro programa diferenciamos , primero las funciones que se encargan de encriptar ;
--Función UDC:(Se encarga de pasar la contraseña a unidades , decenas y centenas)
--Función Pares_a_Binario :(Pasamos los pares a 0 y los impares a 1)
--Función Binario_a_Decimal:(Como su propio nombre indica es una función que pasa de binario a decimal)
+## Funciones (encriptación)
+### Función UDC:(Se encarga de pasar la contraseña a unidades , decenas y centenas)
+### Función Pares_a_Binario :(Pasamos los pares a 0 y los impares a 1)
+### Función Binario_a_Decimal:(Como su propio nombre indica es una función que pasa de binario a decimal)
 
