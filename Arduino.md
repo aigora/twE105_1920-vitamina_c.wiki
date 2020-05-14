@@ -1,5 +1,5 @@
 # Arduino
-_**ADVERTENCIA: ESTA PÁGINA NO ESTÁ COMPLETA TODAVÍA**_
+_**ADVERTENCIA: ESTA PÁGINA NO ESTÁ COMPLETA TODAVÍA. ADEMÁS SE HAN HECHO CAMBIOS EN EL PROGRAMA Y EN EL PROYECTO Y NO SE HAN DOCUMENTADO TODAVÍA, (EL NUEVO PROGRAMA DEL RECEPTOR, EL USO DE NUEVOS COMPONENTES, ETC)**_
 
 Aquí se explica todo lo relacionado con Arduino y el montaje de los componentes del proyecto.
 
@@ -65,7 +65,3 @@ Si estás seguro de que los mensajes se reciben bien, cambia true por false y lo
 El programa del emisor añade además tres cifras iniciales que identifican el número de mensaje. De esta forma, el programa de C que lo recibe en el otro ordenador puede saber si ha faltado algún bloque del mensaje y puede avisar al usuario y no intentar desencriptar el texto, porque el resultado no tendría sentido.
 
 ### Programa del receptor
-Ese programa es algo más sencillo que el emisor.
-Tan solo recibe los mensajes y hace una comprobación de si se ha perdido alguno entre el anterior y el nuevo y si es repetido.
-
-Una vez se recibe el bloque de texto, se envía por el puerto serie al ordenador.
