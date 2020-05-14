@@ -12,6 +12,7 @@ Los componentes **mínimos** que necesitarás serán los siguientes:
 * **Emisor de radio** del tipo FS1000A
 * **Receptor de radio** del tipo XY-MK-5V
 * x6 **cables***
+[Completar esta sección, faltan cosas]
 
 ..................................................
 
@@ -23,7 +24,7 @@ Los componentes que necesitarás para la **versión completa** son:
 * x2 **LEDs** (uno rojo y otro verde)
 * x4 **cables** (además de los 6 anteriores)
 * **Protoboard(s)** (útil tanto si se incluyen los LEDs como si se opta por utilizar solo los módulos de radio).
-
+[Completar esta sección, faltan cosas]
 ***
 
 ### Más información sobre los componentes (FAQs)
