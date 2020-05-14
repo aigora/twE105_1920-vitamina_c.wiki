@@ -29,7 +29,7 @@ Los componentes que necesitarás para la **versión completa** son:
 ### Más información sobre los componentes (FAQs)
 
 ¿Qué **modelo de Arduino** utilizo?
-* El modelo de Arduino utilizado puede ser **casi cualquiera**, las prestaciones necesarias son mínimas. Tan solo se utiliza el puerto serie y un pin digital en la versión más básica y un máximo de tres pines digitales en la versión en la que se utilizan LEDs. Los modelos que se han utilizado para las pruebas se han elegido solo por disponibilidad, tanto Arduino Uno como Arduino Nano tienen USB y pines digitales de sobra, tienen un total de 14. Pueden utilizarse otros modelos que cumplan con esos mínimos. Al utilizar un modelo u otro solo tienes que tener la precaución de seleccionar en el IDE de Arduino el modelo de placa que utilizas.
+* [completar esta parte]
 
 ¿Qué se pierde si se utiliza la versión más básica?
 * **Nada**. Los **LEDs son solo un indicador** del tiempo que se tarda en enviar el mensaje (es prácticamente inapreciable), o si hay un error, en cuyo caso el LED rojo se quedará oscilando indefinidamente.
