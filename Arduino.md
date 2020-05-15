@@ -33,7 +33,13 @@ __________
 ## Más información sobre los componentes (FAQs)
 
 ### ¿Qué **modelo de Arduino** utilizo?
-* [completar esta parte]
+* Los requisitos en cuanto a número de pines en el emisor son mínimos, de uno a tres pines digitales.
+En el receptor sin embargo vamos a necesitar unos cuantos más, de 5 a 10 pines en función de si utilizamos los LEDs.
+Aun así, la mayoría de modelos de Arduino cumplen con estos requisitos.
+Por otra parte, están los recuersos de hardware que requiere la ejecución del programa. En el caso del emisor no son muchos (las pruebas se han hecho con un Arduino Nano sin problemas). Sin embargo, en el caso del receptor, el manejo de la tarjeta SD hace que se requiera una gran parte de la memoria del programa (se ha utilizado un Arduino Uno y el programa ha requerido un 67% de la memoria disponible para las variables del programa.
+Sea como sea, comprueba que el modelo que quieres utilizar cumple con los requisitos necesarios.
+
+     En cuanto al software, solo tendrás que seleccionar el modelo de placa que estés utilizando en el IDE de Arduino antes de subir el programa.
 
 ### ¿Qué se pierde si se utiliza la versión más básica?
 * **Nada**. Los **LEDs son solo un indicador** del tiempo que se tarda en enviar el mensaje (es prácticamente inapreciable), o si hay un error, en cuyo caso el LED rojo se quedará oscilando indefinidamente.
