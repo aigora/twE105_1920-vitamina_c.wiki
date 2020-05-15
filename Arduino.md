@@ -1,54 +1,72 @@
-# Arduino
 _**ADVERTENCIA: ESTA PÁGINA NO ESTÁ COMPLETA TODAVÍA. ADEMÁS SE HAN HECHO CAMBIOS EN EL PROGRAMA Y EN EL PROYECTO Y NO SE HAN DOCUMENTADO TODAVÍA, (EL NUEVO PROGRAMA DEL RECEPTOR, EL USO DE NUEVOS COMPONENTES, ETC)**_
+
+_**EL CONTENIDO DE LA PÁGINA TODAVÍA NO HA SIDO DEBIDAMENTE REVISADO**_
 
 Aquí se explica todo lo relacionado con Arduino y el montaje de los componentes del proyecto.
 
-## Hardware
-### Componentes imprescindibles
+# Hardware
+## Componentes imprescindibles
 
 Los componentes **mínimos** que necesitarás serán los siguientes:
 * x2 **Placas Arduino** (hemos utilizado Arduino Uno y Arduino Nano). *Más detalles más adelante.
 * x2 **cables USB** (del tipo requerido por el modelo de Arduino que utilices, por ejemplo, Arduino UNO utiliza un tipo B, utilizado frecuentemente en impresoras).
 * **Emisor de radio** del tipo FS1000A
 * **Receptor de radio** del tipo XY-MK-5V
-* x6 **cables***
+* x12 **cables***
+* Lector de **tarjetas SD o microSD**
+* Tarjeta SD o microSD (depende del lector que empleemos).
 [Completar esta sección, faltan cosas]
 
 ..................................................
 
 *El tipo de cable depende de del modelo de Arduino que decidamos utilizar y de si utilizamos protoboard o no.
 __________
-### Componentes opcionales
-Los componentes que necesitarás para la **versión completa** son:
-* x2 **resistencias de 220 Ω** (habitualmente este valor para muchos LEDs de esos colores, pero depende del color y del LED que se utilice).
-* x2 **LEDs** (uno rojo y otro verde)
-* x4 **cables** (además de los 6 anteriores)
+## Componentes opcionales
+
+* x7 **resistencias de 220 Ω** (habitualmente este valor para muchos LEDs de esos colores, pero depende del color y del LED que se utilice).
+* x7 **LEDs** (uno rojo y otro verde)
+* **Cables**
 * **Protoboard(s)** (útil tanto si se incluyen los LEDs como si se opta por utilizar solo los módulos de radio).
 [Completar esta sección, faltan cosas]
 ***
 
-### Más información sobre los componentes (FAQs)
+## Más información sobre los componentes (FAQs)
 
-¿Qué **modelo de Arduino** utilizo?
+### ¿Qué **modelo de Arduino** utilizo?
 * [completar esta parte]
 
-¿Qué se pierde si se utiliza la versión más básica?
+### ¿Qué se pierde si se utiliza la versión más básica?
 * **Nada**. Los **LEDs son solo un indicador** del tiempo que se tarda en enviar el mensaje (es prácticamente inapreciable), o si hay un error, en cuyo caso el LED rojo se quedará oscilando indefinidamente.
 
-**Protoboard, ¿es necesaria?**
+### **Protoboard, ¿es necesaria?**
 * Si utilizas LEDs sí, porque es al mejor forma conectarlos y de conectar las resistencias. Si no estás utilizando los LEDs, puede que te resulte más cómodo colocar los módulos de radio en una protoboard.
 
-**¿Cómo funcionan los módulos de radio?**
+### **¿Cómo funcionan los módulos de radio?**
 * Estos módulos de radio consisten en un emisor y un receptor que funcionan siempre en la banda de **433MHz**, para la que en muchos países no se requiere una licencia. Son dos módulos sencillos y económicos por lo que no es muy difícil encontrarlos en algunos proyectos con Arduino. Su alcance en la práctica (debe tenerse en cuenta que se han probado en interiores, sin antena y con condiciones no muy favorables - con obstáculos, etc) no es muy grande, pero si que se transmiten los mensajes unos metros incluso a través de alguna pared.
+
+### ¿Qué tarjeta SD necesito?
+* La tarjeta SD (o micro SD, según el lector del que dispongas), no es necesario que sea muy grande, dependerá del archivo que queramos enviar, pero al ser archivos txt, ocupan poco, por lo que no debería haber problema con la mayoría de tarjetas actuales, que son del orden de varios GB en muchos casos. Cuidado, la tarjeta no puede ser demasiado grande. soporta hasta 32GB (Tarjetas SD y SDHC - High Capacity). Debe estar formateada en FAT16 o FAT32.
 
 ***
 
-### Esquema de montaje
- [Incluir esquemas de conexiones]
+## Esquema de montaje
 
-## Software
+### Receptor
+Aquí se encuentra una imagen creada con Fritzing, en la que se muestran todas las conexiones del programa del receptor. No obstante, el receptor de radio no está incluido en el programa por lo que solo aparece un recuadro. Las conexiones que debes realizar se detallan por escrito a continuación.
+![Imagen conexiones creada con Fritzing](https://github.com/aigora/twE105_1920-vitamina_c/blob/master/IMAGENES/Receptor_con_SD.png)
+Nota aclaratoria: en la imagen, los LEDs de izquierda a derecha son: recepción por radio [azul], avisos [naranja] (cuando se han perdido mensajes), error [rojo], todo listo [verde], grabando datos en la tarjeta SD [azul].
+
+* Módulo de radio: (siguiendo los nombres que aparezcan junto a los pines de tu placa) VCC a 5V, GND a GND, DATA a pin D2.
+* Lector de tarjetas: CS - D10; MISO - D12; MOSI - D11; SCK -D13; VCC a 5V; GND a GND
+* LED verde (esperando/todo listo) - Pin D4
+* LED rojo (error) - Pin D5
+* LED naranja (aviso) - Pin D6
+* LED azul (SD) - Pin D3
+* LED azul (recepción radio) - Pin D7
+
+# Software
 En esta sección se explica el funcionamiento de los programas de Arduino
-### Programa del emisor
+## Programa del emisor
 En este programa, la placa de Arduino **recibe un mensaje por el puerto serie** desde el ordenador (en este proyecto desde el programa de C, pero podría recibirse directamente desde la herramienta del IDE de Arduino - Monitor Serie).
 Los mensajes que reciba la placa de Arduino deben cumplir las siguientes dos condiciones:
 * **No deben exceder la longitud especificada en el programa.**
@@ -65,4 +83,8 @@ Si estás seguro de que los mensajes se reciben bien, cambia true por false y lo
 
 El programa del emisor añade además tres cifras iniciales que identifican el número de mensaje. De esta forma, el programa de C que lo recibe en el otro ordenador puede saber si ha faltado algún bloque del mensaje y puede avisar al usuario y no intentar desencriptar el texto, porque el resultado no tendría sentido.
 
-### Programa del receptor
+***
+
+## Programa del receptor
+
+Debido a las dificultades derivadas de la conexión con el puerto serie, el programa del receptor se ha ido complicando bastante. Una versión inicial algo más simple sigue estando disponible en el repositorio (se mantiene por si en algún momento se soluciona el problema con el puerto serie).
