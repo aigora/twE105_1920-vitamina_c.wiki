@@ -5,6 +5,6 @@
 
 ## Proyecto 
 
--El tronco principal ha sido dividido por fases , la parte principal del programa realizada por Leon y apoyada por Filip y Jorge simplificando el trabajo en funciones .
+-El tronco principal ha sido dividido por fases , la parte principal del programa realizada por Leon y apoyada por Filip y Jorge simplificando el trabajo en funciones.
 
 
