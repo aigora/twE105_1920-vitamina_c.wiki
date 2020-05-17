@@ -45,7 +45,7 @@ Sea como sea, comprueba que el modelo que quieres utilizar cumple con los requis
 * **Nada**. Los **LEDs son solo un indicador** del tiempo que se tarda en enviar el mensaje (es prácticamente inapreciable), o si hay un error, en cuyo caso el LED rojo se quedará oscilando indefinidamente.
 
 ### **Protoboard, ¿es necesaria?**
-* Si utilizas LEDs sí, porque es al mejor forma conectarlos y de conectar las resistencias. Si no estás utilizando los LEDs, puede que te resulte más cómodo colocar los módulos de radio en una protoboard.
+* Si utilizas LEDs sí, porque es la mejor forma conectarlos y de conectar las resistencias. Si no estás utilizando los LEDs, puede que te resulte más cómodo colocar los módulos de radio en una protoboard.
 
 ### **¿Cómo funcionan los módulos de radio?**
 * Estos módulos de radio consisten en un emisor y un receptor que funcionan siempre en la banda de **433MHz**, para la que en muchos países no se requiere una licencia. Son dos módulos sencillos y económicos por lo que no es muy difícil encontrarlos en algunos proyectos con Arduino. Su alcance en la práctica (debe tenerse en cuenta que se han probado en interiores, sin antena y con condiciones no muy favorables - con obstáculos, etc) no es muy grande, pero si que se transmiten los mensajes unos metros incluso a través de alguna pared.
@@ -58,7 +58,7 @@ Sea como sea, comprueba que el modelo que quieres utilizar cumple con los requis
 ## Esquema de montaje
 
 ### Receptor
-Aquí se encuentra una imagen creada con Fritzing, en la que se muestran todas las conexiones del programa del receptor. No obstante, el receptor de radio no está incluido en el programa por lo que solo aparece un recuadro. Las conexiones que debes realizar se detallan por escrito a continuación.
+Aquí se encuentra una imagen creada con Fritzing, en la que se muestran todas las conexiones la placa que va a actuar como receptora. No obstante, el receptor de radio no está incluido en el programa por lo que solo aparece un recuadro. Las conexiones que debes realizar se detallan por escrito a continuación.
 ![Imagen conexiones creada con Fritzing](https://github.com/aigora/twE105_1920-vitamina_c/blob/master/IMAGENES/Receptor_con_SD.png)
 Nota aclaratoria: en la imagen, los LEDs de izquierda a derecha son: recepción por radio [azul], avisos [naranja] (cuando se han perdido mensajes), error [rojo], todo listo [verde], grabando datos en la tarjeta SD [azul].
 
