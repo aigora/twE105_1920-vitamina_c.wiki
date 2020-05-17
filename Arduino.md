@@ -5,6 +5,9 @@ _**EL CONTENIDO DE LA PÁGINA TODAVÍA NO HA SIDO DEBIDAMENTE REVISADO**_
 Aquí se explica todo lo relacionado con Arduino y el montaje de los componentes del proyecto.
 
 # Hardware
+
+Estos son los componentes utilizados en las pruebas, pero sin embargo, puede que utilices unos componentes diferentes, por lo que asegúrate de utilizar las resistencias adecuadas o de conectar los componentes según lo que indiquen los que utilices, etc.
+
 ## Componentes imprescindibles
 
 Los componentes **mínimos** que necesitarás serán los siguientes:
@@ -17,14 +20,14 @@ Los componentes **mínimos** que necesitarás serán los siguientes:
 * Tarjeta SD o microSD (depende del lector que empleemos).
 [Completar esta sección, faltan cosas]
 
-..................................................
+..................................................................................
 
 *El tipo de cable depende de del modelo de Arduino que decidamos utilizar y de si utilizamos protoboard o no.
 __________
 ## Componentes opcionales
 
-* x7 **resistencias de 220 Ω** (habitualmente este valor para muchos LEDs de esos colores, pero depende del color y del LED que se utilice).
-* x7 **LEDs** (uno rojo y otro verde)
+* x7 **resistencias de 220 Ω** (habitualmente este valor para muchos LEDs de esos colores, pero depende del color y del LED que se utilice - ver aclaraciones más adelante en la sección de montaje).
+* x7 **LEDs** (de distintos colores para mayor claridad, o de los colores que se prefiera y disponga, en esta página se habla de los colores utilizados, que facilitan distinguir lo que simboliza cada uno). (2 verdes, 2 rojos, 2 azules y 1 naranja/amarillo)
 * **Cables**
 * **Protoboard(s)** (útil tanto si se incluyen los LEDs como si se opta por utilizar solo los módulos de radio).
 [Completar esta sección, faltan cosas]
@@ -57,6 +60,11 @@ Sea como sea, comprueba que el modelo que quieres utilizar cumple con los requis
 
 ## Esquema de montaje
 
+### Emisor
+Las conexiones en el caso del emisor son más simples que las del receptor.
+Tan solo hay que conectar el negativo y el positivo del emisor de radio a los 5V y al GND de la placa de Arduino y el pin que aparece marcado en el emisor de radio como DATA se conecta al pin 2 de la placa de Arduino.
+Si queremos conectar los LEDs, debemos hacerlo de forma similar a como se hace en el receptor (ver el esquema más abajo), solo que esta vez los pines a los que se conectan son el led verde al pin D4 y el led rojo al pin D3.
+
 ### Receptor
 Aquí se encuentra una imagen creada con Fritzing, en la que se muestran todas las conexiones la placa que va a actuar como receptora. No obstante, el receptor de radio no está incluido en el programa por lo que solo aparece un recuadro. Las conexiones que debes realizar se detallan por escrito a continuación.
 ![Imagen conexiones creada con Fritzing](https://github.com/aigora/twE105_1920-vitamina_c/blob/master/IMAGENES/Receptor_con_SD.png)
@@ -64,11 +72,15 @@ Nota aclaratoria: en la imagen, los LEDs de izquierda a derecha son: recepción 
 
 * Módulo de radio: (siguiendo los nombres que aparezcan junto a los pines de tu placa) VCC a 5V, GND a GND, DATA a pin D2.
 * Lector de tarjetas: CS - D10; MISO - D12; MOSI - D11; SCK -D13; VCC a 5V; GND a GND
-* LED verde (esperando/todo listo) - Pin D4
-* LED rojo (error) - Pin D5
-* LED naranja (aviso) - Pin D6
-* LED azul (SD) - Pin D3
-* LED azul (recepción radio) - Pin D7
+* LED* verde (esperando/todo listo) - Pin D4
+* LED* rojo (error) - Pin D5
+* LED* naranja (aviso) - Pin D6
+* LED* azul (SD) - Pin D3
+* LED* azul (recepción radio) - Pin D7
+
+...................................................................................
+
+*Los LEDs deben conectarse con una resistencia para evitar que se dañen. En muchos casos se utilizan resistencias de 220 Ohmios, pero depende del LED que utilizamos. En el esquema de arriba, se han utilizado resistencias de 100 Ohmios, pero ten cuidado y utiliza la más adecuada para los LEDs que utilices, que como se comenta al principio de la página, en muchos casos son de 220 Ohmios. Utilizar un resistencia mayor solo va a implicar una luminosidad menor, lo que no es problemático en este proyecto, que no se requiere iluminar nada, solo funcionan como indicadores.
 
 # Software
 En esta sección se explica el funcionamiento de los programas de Arduino
