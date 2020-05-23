@@ -1,0 +1,1 @@
+Nada más comenzar el programa nos dará la bienvenida con la siguiente entrada de texto:
