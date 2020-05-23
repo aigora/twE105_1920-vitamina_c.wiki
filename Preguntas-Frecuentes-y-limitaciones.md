@@ -7,3 +7,8 @@ Cuantos más **caracteres vacíos** escribas más probable es que ciertas partes
 
 ## ¿Cómo puedo recibir archivos?
 Antes que nada deberá tener disponible el arduino configurado con lector de tarjeta SD, ya que una vez se haya enviado un archivo, nuestro dispositivo registrará los datos en dicha SD permitiéndonos más tarde describir la ruta de esta en la opción de desencriptar y tener el archivo legible.
+
+## ¿Preguntas sobre Arduino?
+¡Visita la sección FAQs dentro de la página de Arduino!
+
+[Wiki sobre la parte de Arduino - Sección de preguntas y respuestas](https://github.com/aigora/twE105_1920-vitamina_c/wiki/Arduino#m%C3%A1s-informaci%C3%B3n-sobre-los-componentes-faqs)
