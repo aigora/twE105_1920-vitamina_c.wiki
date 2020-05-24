@@ -4,11 +4,9 @@ _**EL CONTENIDO DE LA PÁGINA TODAVÍA NO HA SIDO DEBIDAMENTE REVISADO**_
 
 Aquí se explica todo lo relacionado con Arduino y el montaje de los componentes del proyecto.
 
-# Hardware
-
 Estos son los componentes utilizados en las pruebas, pero sin embargo, puede que utilices unos componentes diferentes, por lo que asegúrate de utilizar las resistencias adecuadas o de conectar los componentes según lo que indiquen los que utilices, etc.
 
-## Componentes imprescindibles
+# Componentes imprescindibles
 
 Los componentes **mínimos** que necesitarás serán los siguientes:
 * x2 **Placas Arduino** (hemos utilizado Arduino Uno y Arduino Nano). *Más detalles más adelante.
@@ -24,7 +22,7 @@ Los componentes **mínimos** que necesitarás serán los siguientes:
 
 *El tipo de cable depende de del modelo de Arduino que decidamos utilizar y de si utilizamos protoboard o no.
 __________
-## Componentes opcionales
+# Componentes opcionales
 
 * x7 **resistencias de 220 Ω** (habitualmente este valor para muchos LEDs de esos colores, pero depende del color y del LED que se utilice - ver aclaraciones más adelante en la sección de montaje).
 * x7 **LEDs** (de distintos colores para mayor claridad, o de los colores que se prefiera y disponga, en esta página se habla de los colores utilizados, que facilitan distinguir lo que simboliza cada uno). (2 verdes, 2 rojos, 2 azules y 1 naranja/amarillo)
@@ -33,7 +31,7 @@ __________
 [Completar esta sección, faltan cosas]
 ***
 
-## Más información sobre los componentes (FAQs)
+# Más información sobre los componentes (FAQs)
 
 ### ¿Qué **modelo de Arduino** utilizo?
 * Los requisitos en cuanto a número de pines en el emisor son mínimos, de uno a tres pines digitales.
@@ -58,7 +56,7 @@ Sea como sea, comprueba que el modelo que quieres utilizar cumple con los requis
 
 ***
 
-## Esquema de montaje
+# Esquema de montaje
 
 ### Emisor
 Las conexiones en el caso del emisor son más simples que las del receptor.
@@ -66,7 +64,7 @@ Tan solo hay que conectar el negativo y el positivo del emisor de radio a los 5V
 Si queremos conectar los LEDs, debemos hacerlo de forma similar a como se hace en el receptor (ver el esquema más abajo), solo que esta vez los pines a los que se conectan son el led verde al pin D4 y el led rojo al pin D3.
 
 ### Receptor
-Aquí se encuentra una imagen creada con Fritzing, en la que se muestran todas las conexiones la placa que va a actuar como receptora. No obstante, el receptor de radio no está incluido en el programa por lo que solo aparece un recuadro. Las conexiones que debes realizar se detallan por escrito a continuación.
+Aquí se encuentra una imagen creada con Fritzing, en la que se muestran todas las conexiones la placa que va a actuar como receptora. No obstante, el receptor de radio no está incluido en el programa por lo que solo aparece un recuadro. Este esquema puede facilitar un poco las cosas, pero **es importante** que te bases en **lo que está escrito a continuación del esquema**, donde además se **aclaran algunas cosas importantes**:
 ![Imagen conexiones creada con Fritzing](https://github.com/aigora/twE105_1920-vitamina_c/blob/master/IMAGENES/Receptor_con_SD.png)
 Nota aclaratoria: en la imagen, los LEDs de izquierda a derecha son: recepción por radio [azul], avisos [naranja] (cuando se han perdido mensajes), error [rojo], todo listo [verde], grabando datos en la tarjeta SD [azul].
 
@@ -78,31 +76,8 @@ Nota aclaratoria: en la imagen, los LEDs de izquierda a derecha son: recepción 
 * LED* azul (SD) - Pin D3
 * LED* azul (recepción radio) - Pin D7
 
+**AVISO IMPORTANTE**: no mires solo la imagen, debes fijarte en los nombres que habrá junto a cada pin del componente que utilices. En algún caso podrían estar situados de forma diferente.
+
 ...................................................................................
 
-*Los LEDs deben conectarse con una resistencia para evitar que se dañen. En muchos casos se utilizan resistencias de 220 Ohmios, pero depende del LED que utilizamos. En el esquema de arriba, se han utilizado resistencias de 100 Ohmios, pero ten cuidado y utiliza la más adecuada para los LEDs que utilices, que como se comenta al principio de la página, en muchos casos son de 220 Ohmios. Utilizar un resistencia mayor solo va a implicar una luminosidad menor, lo que no es problemático en este proyecto, que no se requiere iluminar nada, solo funcionan como indicadores.
-
-# Software
-En esta sección se explica el funcionamiento de los programas de Arduino
-## Programa del emisor
-En este programa, la placa de Arduino **recibe un mensaje por el puerto serie** desde el ordenador (en este proyecto desde el programa de C, pero podría recibirse directamente desde la herramienta del IDE de Arduino - Monitor Serie).
-Los mensajes que reciba la placa de Arduino deben cumplir las siguientes dos condiciones:
-* **No deben exceder la longitud especificada en el programa.**
-* Deben **terminarse las cadenas de texto en #·** (Esto se utiliza para marcar el final de los mensajes.
-Esto es así por varios motivos. Los mensajes que se transmiten por radio no deben exceder una longitud determinada. Por eso se utilizan bloques de una determinada longitud (especificada en el programa y que durante las pruebas ha rondado los 100 caracteres aproximadamente, aunque se ha modificado algunas veces, consulta el programa para el dato exacto).
-Además, **no se puede enviar de golpe un texto muy largo** al Arduino. Se producen errores. Por ello, los mensajes se van enviando desde el programa de C a la placa de Arduino cada cierto tiempo.
-
-A nivel de código, se utiliza la **librería VirtualWire** que contiene las instrucciones para iniciar la conexión con el módulo de radio, establecer la velocidad y para enviar y recibir los mensajes.
-**Cuando la señal no sea muy buena** y se pierdan parte de los mensajes, hay una opción que permite que los mensajes **se envíen dos veces cada vez**. Tardará el doble de tiempo en enviarse el mensaje completo pero al menos es más probable que lleguen todos.
-
-`const boolean dobleenvio = true;`
-
-Si estás seguro de que los mensajes se reciben bien, cambia true por false y los mensajes solo se enviarán una vez.
-
-El programa del emisor añade además tres cifras iniciales que identifican el número de mensaje. De esta forma, el programa de C que lo recibe en el otro ordenador puede saber si ha faltado algún bloque del mensaje y puede avisar al usuario y no intentar desencriptar el texto, porque el resultado no tendría sentido.
-
-***
-
-## Programa del receptor
-
-Debido a las dificultades derivadas de la conexión con el puerto serie, el programa del receptor se ha ido complicando bastante. Una versión inicial algo más simple sigue estando disponible en el repositorio (se mantiene por si en algún momento se soluciona el problema con el puerto serie).
+*Los LEDs deben conectarse con una resistencia para evitar que se dañen/quemen. **En muchos casos se utilizan resistencias de 220 Ohmios**, pero depende del LED que utilizamos. En el esquema de arriba, se han utilizado varias resistencias de 100 Ohmios, pero ten cuidado y **utiliza la más adecuada para los LEDs que utilices**, que como se comenta al principio de la página, en muchos casos son de 220 Ohmios. Utilizar un resistencia mayor solo va a implicar una luminosidad menor, lo que no es problemático en este proyecto, que no se requiere iluminar nada, solo funcionan como indicadores.
