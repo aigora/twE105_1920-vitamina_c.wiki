@@ -80,4 +80,4 @@ Nota aclaratoria: en la imagen, los LEDs de izquierda a derecha son: recepción 
 
 ...................................................................................
 
-*Los LEDs deben conectarse con una resistencia para evitar que se dañen/quemen. **En muchos casos se utilizan resistencias de 220 Ohmios**, pero depende del LED que utilizamos. En el esquema de arriba, se han utilizado varias resistencias de 100 Ohmios, pero ten cuidado y **utiliza la más adecuada para los LEDs que utilices**, que como se comenta al principio de la página, en muchos casos son de 220 Ohmios. Utilizar un resistencia mayor solo va a implicar una luminosidad menor, lo que no es problemático en este proyecto, que no se requiere iluminar nada, solo funcionan como indicadores.
+*Los LEDs deben conectarse con una resistencia para evitar que se dañen/quemen. **En muchos casos se utilizan resistencias de 220 Ohmios** (las mostradas en el esquema), pero depende del LED que utilizamos. Ten cuidado y **utiliza la más adecuada para los LEDs que utilices**.
