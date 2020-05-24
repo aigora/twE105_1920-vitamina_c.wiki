@@ -72,7 +72,7 @@ Con esto, en programa va a comparar el número que precede al mensaje con el ant
 
 ## Setup
 
-En esta parte, se conecta con el ordenador (solo para mostrar mensajes mediante el monitor serie del IDE de Arduino).
+En esta parte, se conecta con el ordenador (solo para mostrar mensajes mediante el monitor serie del IDE de Arduino). Se configuran los pines como salidas, se inicia la tarjeta y se inicia el módulo de radio.
 
 `vw_setup(3000)` inicia la comunicación con el módulo receptor de radio. Como parámetro necesita la velocidad de comunicación, en bps.
 
