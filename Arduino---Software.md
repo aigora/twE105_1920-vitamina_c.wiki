@@ -3,7 +3,27 @@ _**EL CONTENIDO DE LA PÁGINA TODAVÍA NO HA SIDO DEBIDAMENTE REVISADO**_
 _**PÁGINA INCOMPLETA**_
 
 En esta sección se explica el funcionamiento de los programas de Arduino
+
+# Antes de comenzar... ¿Cuál es la forma de los mensajes?
+
+Como se explica a continuación, los mensajes que se transmiten no pueden ser demasiado largos, de manera que hay que dividirlos. ¿Pero que ocurriría si se perdiese un mensaje por el camino?
+
+Esperamos que no ocurra, pero si ocurre, las consecuencias son bastante negativas. A parte de la más obvia, la pérdida de datos, al desencriptar, es imprescindible que el mensaje esté completo.
+
+Para paliar esto, el programa del emisor se encarga de añadir un número de bloque a los mensajes, de manera que el receptor sabe si se ha perdido alguno.
+
+Esto también permite que si utilizamos el modo de doble envío (activado por defecto) se descarten los mensajes repetidos.
+
+De esta forma los mensajes quedan como:
+
+`001Esto es un mensaje de prueba#·`
+
+#· se utiliza como indicador de donde termina el mensaje. Esté hecho pensando en dos motivos: que la longitud de los bloques no tenga que ser exactamente la que espera el programa de Arduino y que de cara a un último bloque que salvo una casualidad (bastante improbable), será más corto que los anteriores.
+
+*Nota: es posible que haya un error y que no se detecten #· y solo se detecte # (Falta comprobarlo).
+
 # Programa del emisor
+
 En este programa, la placa de Arduino **recibe un mensaje por el puerto serie** desde el ordenador (en este proyecto desde el programa de C, pero podría recibirse directamente desde la herramienta del IDE de Arduino - Monitor Serie).
 Los mensajes que reciba la placa de Arduino deben cumplir las siguientes dos condiciones:
 * **No deben exceder la longitud especificada en el programa.**
@@ -33,15 +53,16 @@ Además de esa librería, para el uso de la tarjeta SD hay que incluir las libre
 
 Declaramos los pines que vamos a utilizar como constantes con un nombre para que el resto del programa sea más legible y por si hay que realizar algún cambio que sea más sencillo.
 
-```#define led_sd 3 //Led de actividad de la SD       AZUL
+```
+#define receptor 2
+#define sd_pin 10
+#define led_sd 3 //Led de actividad de la SD
+#define led_listo 4 //Led que indica que el programa está esperando recibir una transmisión
+#define led_recibido 7 //Led que indica que se ha recibido un mensaje
+#define led_error 5 //Led que indica que ha habido un problema/error
+#define led_aviso 6 //Led que indica si se ha perdido algún mensaje doble (si se han perdido las dos repeticiones es un error directamente
 
-#define led_listo 4 //Led que indica que el programa está esperando recibir una transmisión      VERDE
-
-#define led_recibido 7 //Led que indica que se ha recibido un mensaje       AZUL
-
-#define led_error 5 //Led que indica que ha habido un problema/error      ROJO
-
-#define led_aviso 6 //Led que indica si se ha perdido algún mensaje doble (si se han perdido las dos repeticiones es un error directamente      AMARILLO```
+```
 
 De la misma manera que en el emisor se podía seleccionar la opción de doble envío, aquí hay que seleccionarla si queremos que no se guarden mensajes repetidos.
 
@@ -49,4 +70,12 @@ De la misma manera que en el emisor se podía seleccionar la opción de doble en
 
 Con esto, en programa va a comparar el número que precede al mensaje con el anterior que se recibió y solo va a guardar los mensajes que sean nuevos.
 
+## Setup
 
+En esta parte, se conecta con el ordenador (solo para mostrar mensajes mediante el monitor serie del IDE de Arduino).
+
+`vw_setup(3000)` inicia la comunicación con el módulo receptor de radio. Como parámetro necesita la velocidad de comunicación, en bps.
+
+`vw_set_rx_pin(receptor)` especifica a qué pin está conectado. Como los pines están nombrados con constantes, el parámetro es "receptor", que equivale al pin 2 al que se conecta.
+
+Más información próximamente
