@@ -5,10 +5,10 @@ Ahora bien... **¿Qué es vitamina_C?** Es un programa de **gestión de datos** 
 
 
 ## ¿Qué puedo hacer con vitamina_C?
-En la **versión simple** del programa el cual podrás utilizar para **cualquier** tipo de **sistema operativo** (Windows, IOS, Linux...)
+En la **Vitamina_C_Simple** del programa el cual podrás utilizar para **cualquier** tipo de **sistema operativo** (Windows, IOS, Linux...)
 tendrás acceso a la encriptación y desencriptación de archivos.
 
-En la **versión compleja** del programa **solo disponible** para dispositivos con **Windows** (debido al uso de la librería windows.h) además de las funciones simples tendríamos la opción de envío de datos por radio con arduino y la configuración de este.
+En la **Vitamina_C_Complex** del programa **solo disponible** para dispositivos con **Windows** (debido al uso de la librería windows.h) además de las funciones simples tendríamos la opción de envío de datos por radio con arduino y la configuración de este.
 
 
 ## Comparativa con ideas propuestas y resultado final.
@@ -23,7 +23,7 @@ Esta probablemente ha sido la parte que más pruebas ha necesitado y no hubiese 
 
      Fomentar el trabajo cooperativo y el reparto de tareas.
 Uno de los mayores logros de este trabajo ha sido el reparto de tareas proporcional y el ambiente de trabajo sano que se ha tenido en el desarrollo del proyecto. Todo el mundo ha mostrado disponibilidad durante la pandemia y pese a un largo parón que supuso la situación, el ritmo se mantuvo sin ninguna otra incidencia.
-En principio Adrián se encargaría de la parte de arduino, León del planteamiento del proyecto y Filip y Jorge de la creación de un tronco central que haría solo llamadas a funciones que se implementarían a partir de la estructura planteada, pero más tarde para agilizar el trabajo hicimos llamadas por Teams, compartiendo pantallas haciendo entre todos las tareas más complejas y luego de manera individual otras más simples como la apertura de issues, la creación de funciones o el logo final. 
+En principio Adrián se encargaría de la parte de arduino, León del planteamiento y coordinación del proyecto y Filip y Jorge de la creación de un tronco central que haría solo llamadas a funciones que se implementarían a partir de la estructura planteada, pero más tarde para agilizar el trabajo hicimos llamadas por Teams, compartiendo pantallas haciendo entre todos las tareas más complejas y luego de manera individual otras más simples como la apertura de issues, la creación de funciones o el logo final. 
 
 
 
