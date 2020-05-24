@@ -5,10 +5,10 @@ Ahora bien... **¿Qué es vitamina_C?** Es un programa de **gestión de datos** 
 
 
 ## ¿Qué puedo hacer con vitamina_C?
-En **Vitamina_C_Simple** podrá ser utilizado para **cualquier** tipo de **sistema operativo** (Windows, IOS, Linux...)
-tendrás acceso a la encriptación y desencriptación de archivos.
+**Vitamina_C_Simple** podrá ser utilizado para **cualquier** tipo de **sistema operativo** (Windows, IOS, Linux...) y
+con él tendrás acceso a la encriptación y desencriptación de archivos.
 
-En **Vitamina_C_Complex** estará **solo disponible** para dispositivos con **Windows** (debido al uso de la librería windows.h) además de las funciones simples tendríamos la opción de envío de datos por radio con arduino y la configuración de este.
+**Vitamina_C_Complex** estará **solo disponible** para dispositivos con **Windows** (debido al uso de la librería windows.h) pero además de las funciones de la versión simple, desbloqueará la opciones de envío de datos por radio con arduino y la configuración de este.
 
 
 ## Comparativa con ideas propuestas y resultado final.
