@@ -11,4 +11,4 @@ Antes que nada deberá tener disponible el arduino configurado con lector de tar
 ## ¿Preguntas sobre Arduino?
 ¡Visita la sección FAQs dentro de la página de Arduino!
 
-[Wiki sobre la parte de Arduino - Sección de preguntas y respuestas](https://github.com/aigora/twE105_1920-vitamina_c/wiki/Arduino#m%C3%A1s-informaci%C3%B3n-sobre-los-componentes-faqs)
+[Wiki sobre la parte de Arduino - Sección de preguntas y respuestas](https://github.com/aigora/twE105_1920-vitamina_c/wiki/Arduino---Hardware#m%C3%A1s-informaci%C3%B3n-sobre-los-componentes-faqs)
