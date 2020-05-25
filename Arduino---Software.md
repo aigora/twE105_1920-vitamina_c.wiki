@@ -46,7 +46,7 @@ El programa del emisor añade además tres cifras iniciales que identifican el n
 
 Debido a las dificultades derivadas de la conexión con el puerto serie, el programa del receptor se ha ido complicando bastante. Una versión inicial algo más simple sigue estando disponible en el repositorio (se mantiene por si en algún momento se soluciona el problema con el puerto serie).
 
-##Librerías y constantes
+## Librerías y constantes
 
 Al igual que para el emisor utilizamos la librería **VirtualWire**, para la comunicación por radio.
 Además de esa librería, para el uso de la tarjeta SD hay que incluir las librerías **SPI** y **SD**.
@@ -72,10 +72,33 @@ Con esto, en programa va a comparar el número que precede al mensaje con el ant
 
 ## Setup
 
-En esta parte, se conecta con el ordenador (solo para mostrar mensajes mediante el monitor serie del IDE de Arduino). Se configuran los pines como salidas, se inicia la tarjeta y se inicia el módulo de radio.
+El programa inicia la comunicación con el puerto serie, con la tarjeta y con el receptor de radio.
+**Si no se quiere utilizar tarjeta SD hay que utilizar el programa original**, porque si no se inicia correctamente la tarjeta SD el programa entra en un bucle infinito.
 
-`vw_setup(3000)` inicia la comunicación con el módulo receptor de radio. Como parámetro necesita la velocidad de comunicación, en bps.
+La comunicación con el ordenador se inicia porque aunque no se pueden leer los mensajes que envía Arduino con el programa de C, **sí que se pueden ver los mensajes que llegan y más información sobre el estado del programa desde el monitor serie del IDE de Arduino**.
 
-`vw_set_rx_pin(receptor)` especifica a qué pin está conectado. Como los pines están nombrados con constantes, el parámetro es "receptor", que equivale al pin 2 al que se conecta.
+## Loop
 
-Más información próximamente
+Recibe el mensaje, lo guarda, comprueba el número de bloque y guarda el mensaje en la tarjeta SD y los envía también por el puerto serie.
+
+La **función mensajesperdidos** extrae del String entrante el número de bloque y lo compara con el último número de bloque que se recibió. Si la diferencia entre dichos números no es uno, se ha perdido algún bloque, por lo tanto, se avisa, porque esto imposibilitaría la desencriptación.
+
+```
+void mensajesperdidos(char entrante[], int bloque, int anteriorbloque){
+       bloque = ((entrante[0]-'0')*100)+((entrante[1]-'0')*10)+(entrante[2])-'0';
+       if ((bloque-anteriorbloque)>1){
+          Serial.println("ADVERTENCIA:");
+          Serial.println("Uno o más mensajes no han sido recibidos");
+          Serial.println("Solución: reiniciar");
+          digitalWrite (led_aviso, HIGH);
+       }
+}
+```
+Si el **doble envío está activado**, además de todo el proceso de recepción del mensaje, se ejecuta la siguiente comprobación:
+
+`if (bloque!=anteriorbloque)`
+
+Si es cierto, significará que el mensaje es nuevo y se procede a su guardado.
+Si es falso solo se advierte que el mensaje es repetido.y no se guarda nada.
+
+
