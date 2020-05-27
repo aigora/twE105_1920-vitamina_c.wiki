@@ -60,8 +60,10 @@ Sea como sea, comprueba que el modelo que quieres utilizar cumple con los requis
 Las conexiones en el caso del emisor son más simples que las del receptor.
 Tan solo hay que conectar el negativo y el positivo del emisor de radio a los 5V y al GND de la placa de Arduino y el pin que aparece marcado en el emisor de radio como DATA se conecta al pin 2 de la placa de Arduino.
 Si queremos conectar los LEDs, debemos hacerlo de forma similar a como se hace en el receptor (ver el esquema más abajo), solo que esta vez los pines a los que se conectan son el led verde al pin D4 y el led rojo al pin D3.
-
+![](https://github.com/aigora/twE105_1920-vitamina_c/blob/master/IMAGENES/Emisor.jpg)
 ### Receptor
+
+![](https://github.com/aigora/twE105_1920-vitamina_c/blob/master/IMAGENES/Receptor.jpg)
 Aquí se encuentra una imagen creada con Fritzing, en la que se muestran todas las conexiones la placa que va a actuar como receptora. No obstante, el receptor de radio no está incluido en el programa por lo que solo aparece un recuadro. Este esquema puede facilitar un poco las cosas, pero **es importante** que te bases en **lo que está escrito a continuación del esquema**, donde además se **aclaran algunas cosas importantes**:
 ![Imagen conexiones creada con Fritzing](https://github.com/aigora/twE105_1920-vitamina_c/blob/master/IMAGENES/Receptor_con_SD.png)
 Nota aclaratoria: en la imagen, los LEDs de izquierda a derecha son: recepción por radio [azul], avisos [naranja] (cuando se han perdido mensajes), error [rojo], todo listo [verde], grabando datos en la tarjeta SD [azul].
