@@ -19,17 +19,17 @@ El programa continuará ejecutando la introducción a este con el rótulo del pr
 
 ### Opciones
 La siguiente pantalla le ofrecerá tres opciones.
-1. Encriptar un archivo:
+1. **Encriptar un archivo:**
 En este apartado debe leer con cautela las indicaciones, ingresar la ruta del archivo (o el nombre con la terminación correspondiente si el fichero ya se encuentra en la misma carpeta).
 Una vez introducido pulsaremos enter y deberán salirnos los respectivos mensajes de confirmación.
 Si todo ha salido bien le pedirá ingresar la ruta del archivo (se da el mismo caso que en el paso anterior) donde desea escribir la encriptación (puede escribir el archivo inicial pero sobrescribirá los datos).
 Por última vez le saldrán los mensajes de confirmación de la tarea y le dará la opción a salir del programa ('N') o continuar pulsando cualquier tecla.
 
-2. Desencriptar un archivo
+2. **Desencriptar un archivo**
 Este apartado funciona de manera idéntica al anterior en todos los aspectos y solo variará el texto encriptado que vayamos a traducir y la ruta que definamos para la creación del archivo desencriptado. La contraseña usada para desencriptar debe ser la misma que se usó para encriptar el archivo original, si no el mensaje será alterado y se deberá "encriptar" el archivo con la contraseña errónea para recuperar el archivo anterior.
 
-3. Salir
-Al pulsar esta opción se guardarán los datos y se saldrá automáticamente del programa.
+**3. Salir**
+Al pulsar esta opción se saldrá automáticamente del programa.
 
 
 
@@ -37,13 +37,13 @@ Al pulsar esta opción se guardarán los datos y se saldrá automáticamente del
 ## Vitamina_C_Complex
 Cabe recordar que esta versión solo funciona en sistemas operativos Windows.
 ### Usuario y Contraseña // Bienvenido a Vitamina C
-El modo de empleo es idéntico al de Vitamina_C_Simple hasta aquí. 
+El modo de empleo es idéntico al de [Vitamina_C_Simple](https://github.com/aigora/twE105_1920-vitamina_c/wiki/Tutorial#vitamina_c_simple) hasta aquí. 
 Las diferencias las encontramos al llegar al menú de opciones.
 
 ### Opciones - Menú principal
-1. Encriptar un archivo (ver Vitamina C simple)
-2. Desencriptar un archivo (ver Vitamina C simple)
-3. Enviar un archivo por radio - Se requiere Arduino y haber realizado la conexión (ver opción 4)
+1. **Encriptar** un archivo (ver Vitamina C simple)
+2. **Desencriptar** un archivo (ver Vitamina C simple)
+3. **Enviar un archivo por radio** - Se requiere Arduino y haber realizado la conexión (ver opción 4)
 
    Como bien se indica en el propio menú, solo podemos utilizarla si se ha establecido la conexión con Arduino primero, ejecutando necesariamente la opción 4 ([+info - ¿Por qué no se realiza la conexión automáticamente?](https://github.com/aigora/twE105_1920-vitamina_c/wiki/Preguntas-Frecuentes-y-limitaciones#por-qu%C3%A9-no-se-establece-la-conexi%C3%B3n-con-el-puerto-serie-autom%C3%A1ticamente)).
 
@@ -51,11 +51,11 @@ Las diferencias las encontramos al llegar al menú de opciones.
 
    Debe tenerse en cuenta que la correcta ejecución de esta parte del programa no implica su correcto envío por la radio, solo indica que se ha transmitido correctamente a la placa de Arduino. Si en el proceso en el que recibe el mensaje Arduino y lo envía se produce un error lo tendremos que ver indicado en el LED de error que conectemos a la placa.
 
-4. Establecer conexión con Arduino - Se requiere Arduino
+4. **Establecer conexión con Arduino** - Se requiere Arduino
    Accederemos a un submenú con las opciones de configuración.
 
    Si queremos que se establezca conexión automáticamente ([+info - Librería Serial](https://github.com/aigora/twE105_1920-vitamina_c/wiki/Funciones#librer%C3%ADa-serial)) pulsaremos 0. Si por el contrario queremos conectarnos a un puerto en concreto, tendremos que escribirlo, con las letras COM y seguido (sin espacio) del número de puerto. (Por ejemplo: COM3). Si queremos salir hay que escribir la palabra "salir".
 
    Si la conexión se establece correctamente, el programa vuelve al menú principal. Si hay algún error, vuelve al menú para establecer conexión. Ten en cuenta que si no consigues establecer conexión pero decides que quieres encriptar o desencriptar archivos en el ordenador, puedes salir de este menú y seguir usando el programa pero sin as funcionalidades que ofrece el uso de Arduino.
 
-5. Salir
+5. Salir: finaliza el programa.
