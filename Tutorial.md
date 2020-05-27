@@ -58,4 +58,10 @@ Las diferencias las encontramos al llegar al menú de opciones.
 
    Si la conexión se establece correctamente, el programa vuelve al menú principal. Si hay algún error, vuelve al menú para establecer conexión. Ten en cuenta que si no consigues establecer conexión pero decides que quieres encriptar o desencriptar archivos en el ordenador, puedes salir de este menú y seguir usando el programa pero sin as funcionalidades que ofrece el uso de Arduino.
 
-5. Salir: finaliza el programa.
+5. **Salir**: finaliza el programa.
+
+Puedes ver como **recibir archivos** [aquí](https://github.com/aigora/twE105_1920-vitamina_c/wiki/Preguntas-Frecuentes-y-limitaciones#c%C3%B3mo-puedo-recibir-archivos)
+
+***
+
+Recuerda que si tienes **dudas** sobre el funcionamiento de alguna de las partes del programa **puedes consultar las páginas de preguntas y respuestas** del [proyecto](https://github.com/aigora/twE105_1920-vitamina_c/wiki/Preguntas-Frecuentes-y-limitaciones) y [sobre el Hardware relacionado con Arduino](https://github.com/aigora/twE105_1920-vitamina_c/wiki/Arduino---Hardware#m%C3%A1s-informaci%C3%B3n-sobre-los-componentes-faqs) además de toda la información más detallada en el resto de páginas de la wiki.
