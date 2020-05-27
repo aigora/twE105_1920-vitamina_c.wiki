@@ -12,3 +12,6 @@ Antes que nada deberá tener disponible el arduino configurado con lector de tar
 ¡Visita la sección FAQs dentro de la página de Arduino!
 
 [Wiki sobre la parte de Arduino - Sección de preguntas y respuestas](https://github.com/aigora/twE105_1920-vitamina_c/wiki/Arduino---Hardware#m%C3%A1s-informaci%C3%B3n-sobre-los-componentes-faqs)
+
+## ¿Por qué no se establece la conexión con el puerto serie automáticamente?
+Si bien es cierto que existe la posibilidad de que la conexión se establezca sin necesidad de que el usuario especifique el puerto, esta opción debe seleccionarse desde el menú para establecer la conexión. Pero, ¿por qué?. La respuesta es muy sencilla: el programa utilizado para la conexión automática conecta con el primer puerto serie que encuentra, que no es necesariamente el deseado, por lo que el usuario tiene que tener posibilidad de elegir.
