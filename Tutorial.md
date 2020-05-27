@@ -39,6 +39,8 @@ Cabe recordar que esta versión solo funciona en sistemas operativos Windows.
 ### Usuario y Contraseña // Bienvenido a Vitamina C
 El modo de empleo es idéntico al de Vitamina_C_Simple hasta aquí. 
 Las diferencias las encontramos al llegar al menú de opciones.
+
+## Opciones - Menú principal
 1. Encriptar un archivo (ver Vitamina C simple)
 2. Desencriptar un archivo (ver Vitamina C simple)
 3. Enviar un archivo por radio - Se requiere Arduino y haber realizado la conexión (ver opción 4)
