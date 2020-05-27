@@ -25,4 +25,10 @@ Una de las funcionalidades principales de nuestro proyecto se basa en el trabajo
 
 **Fichero(Salida)**-Este sera el fichero que le llegara al destinatario (encriptado ) , fichero con el cual la parte de desencriptación de nuestro programa deberá trabajar .En cristiano , este será el mensaje que recibiremos y que deberemos "pasar" por el desencrpitador.    
 
+# Librería Serial
+Es una librería capaz de establecer una conexión con un Arduino mediante el puerto serie, de enviar datos y de finalizar dicha conexión. Como función novedosa, incluye la posibilidad de establecer la conexión automáticamente. Este proceso lo realiza recorriendo un vector bidimensional que contiene los nombres de los puertos serie COM1 a COM9. Va probando cada uno y en cuanto consigue conectar con uno, deja de buscar. Esto tiene pros y contras. Por una parte es más sencillo de cara al usuario, no hace falta recordar el puerto al que se conecta Arduino (además de no ser siempre el mismo). El problema es la falta elección, no puedes elegir a qué puerto te conectas. Para ello, existe en el submenú implementado en el menú principal; la posibilidad de elegir manualmente el puerto al que conectarse.
 
+# Librería Gráficos
+Es una librería que permite el uso de pequeños "gráficos" como barras de progreso. En este momento, no están en uso el 100% de las funciones de esta librería.
+Entre las que estás en uso se encuentran las relacionadas con las barras de progreso. Permiten iniciarla, añadirle un título, actualizarla y finalizarla, escribiendo "COMPLETO" junto a la barra o escribiendo de igual modo "INTERRUMPIDO/ERROR".
+La librería estaba enfocada a incorporar todas las funciones relacionadas con mostrar algunos elementos "gráficos" en un fichero separado del programa principal del proyecto.
