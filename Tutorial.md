@@ -1,6 +1,5 @@
-# MODO DE EMPLEO
-## Vitamina_C_Simple
-### Usuario y Contraseña
+# Vitamina_C_Simple
+## Usuario y Contraseña
 Nada más ejecutar el .exe el programa nos dará la bienvenida con la pantalla de inicio de sesión. Como podrá leer si es la primera vez que usa el programa deberá crear un usuario con la opc.2, más abajo nos presentará las opciones:
 
 1. Iniciar sesión como usuario ya registrado:
@@ -17,7 +16,7 @@ Esta opción deberá ser la primera en ser ejecutada si no ha utilizado el progr
 ### Bienvenido a Vitamina C
 El programa continuará ejecutando la introducción a este con el rótulo del programa y le pedirá que introduzca una contraseña que se usará para encriptar/desencriptar el texto que desee, no es necesario que coincida con su contraseña de usuario pero sí se recomienda un uso de 12 caracteres para evitar una encriptación poco eficiente.
 
-### Opciones
+## Opciones
 La siguiente pantalla le ofrecerá tres opciones.
 1. **Encriptar un archivo:**
 En este apartado debe leer con cautela las indicaciones, ingresar la ruta del archivo (o el nombre con la terminación correspondiente si el fichero ya se encuentra en la misma carpeta).
@@ -34,13 +33,13 @@ Al pulsar esta opción se saldrá automáticamente del programa.
 
 
 
-## Vitamina_C_Complex
+# Vitamina_C_Complex
 Cabe recordar que esta versión solo funciona en sistemas operativos Windows.
-### Usuario y Contraseña // Bienvenido a Vitamina C
+## Usuario y Contraseña // Bienvenido a Vitamina C
 El modo de empleo es idéntico al de [Vitamina_C_Simple](https://github.com/aigora/twE105_1920-vitamina_c/wiki/Tutorial#vitamina_c_simple) hasta aquí. 
 Las diferencias las encontramos al llegar al menú de opciones.
 
-### Opciones - Menú principal
+## Opciones - Menú principal
 1. **Encriptar** un archivo (ver Vitamina C simple)
 2. **Desencriptar** un archivo (ver Vitamina C simple)
 3. **Enviar un archivo por radio** - Se requiere Arduino y haber realizado la conexión (ver opción 4)
@@ -63,5 +62,5 @@ Las diferencias las encontramos al llegar al menú de opciones.
 Puedes ver como **recibir archivos** [aquí](https://github.com/aigora/twE105_1920-vitamina_c/wiki/Preguntas-Frecuentes-y-limitaciones#c%C3%B3mo-puedo-recibir-archivos)
 
 ***
-
+# Más información
 Recuerda que si tienes **dudas** sobre el funcionamiento de alguna de las partes del programa **puedes consultar las páginas de preguntas y respuestas** del [proyecto](https://github.com/aigora/twE105_1920-vitamina_c/wiki/Preguntas-Frecuentes-y-limitaciones) y [sobre el Hardware relacionado con Arduino](https://github.com/aigora/twE105_1920-vitamina_c/wiki/Arduino---Hardware#m%C3%A1s-informaci%C3%B3n-sobre-los-componentes-faqs) además de toda la información más detallada en el resto de páginas de la wiki.
