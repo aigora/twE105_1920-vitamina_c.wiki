@@ -13,9 +13,6 @@ Esta opción deberá ser la primera en ser ejecutada si no ha utilizado el progr
 
 [Esta parte está todavía en desarrollo servirá más adelante para mejorar la seguridad y acelerar los procesos para el usuario]
 
-### Bienvenido a Vitamina C
-El programa continuará ejecutando la introducción a este con el rótulo del programa.
-
 ## Opciones
 La siguiente pantalla le ofrecerá tres opciones.
 1. **Encriptar un archivo:**
