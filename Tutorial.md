@@ -44,16 +44,17 @@ Las diferencias las encontramos al llegar al menú de opciones.
 2. **Desencriptar** un archivo (ver Vitamina C simple)
 3. **Enviar un archivo por radio** - Se requiere Arduino y haber realizado la conexión (ver opción 4)
 
-   Como bien se indica en el propio menú, solo podemos utilizarla si se ha establecido la conexión con Arduino primero, ejecutando necesariamente la opción 4 ([+info - ¿Por qué no se realiza la conexión automáticamente?](https://github.com/aigora/twE105_1920-vitamina_c/wiki/Preguntas-Frecuentes-y-limitaciones#por-qu%C3%A9-no-se-establece-la-conexi%C3%B3n-con-el-puerto-serie-autom%C3%A1ticamente)).
+Como bien se indica en el propio menú, solo podemos utilizarla si se ha establecido la conexión con Arduino primero, ejecutando necesariamente la opción 4 ([+info - ¿Por qué no se realiza la conexión automáticamente?](https://github.com/aigora/twE105_1920-vitamina_c/wiki/Preguntas-Frecuentes-y-limitaciones#por-qu%C3%A9-no-se-establece-la-conexi%C3%B3n-con-el-puerto-serie-autom%C3%A1ticamente)).
 
-   Aclarado esto, el funcionamiento de esta opción es muy sencillo, tan solo tenemos que introducir la ruta de acceso al archivo [igual que hacíamos al introducir la ruta de acceso al fichero que queríamos encriptar, etc](https://github.com/aigora/twE105_1920-vitamina_c/wiki/Tutorial#opciones). Una vez sea lea el archivo, siempre y cuando no haya un error y se detenga el programa, el mensaje se comenzará a enviar. En la pantalla veremos unas barras de progreso (más o menos dependiendo de la longitud del mensaje) que nos indicarán que el mensaje se está enviando.
+Aclarado esto, el funcionamiento de esta opción es muy sencillo, tan solo tenemos que introducir la ruta de acceso al archivo [igual que hacíamos al introducir la ruta de acceso al fichero que queríamos encriptar, etc](https://github.com/aigora/twE105_1920-vitamina_c/wiki/Tutorial#opciones). Una vez sea lea el archivo, siempre y cuando no haya un error y se detenga el programa, el mensaje se comenzará a enviar. En la pantalla veremos unas barras de progreso (más o menos dependiendo de la longitud del mensaje) que nos indicarán que el mensaje se está enviando.
 
-   Debe tenerse en cuenta que la correcta ejecución de esta parte del programa no implica su correcto envío por la radio, solo indica que se ha transmitido correctamente a la placa de Arduino. Si en el proceso en el que recibe el mensaje Arduino y lo envía se produce un error lo tendremos que ver indicado en el LED de error que conectemos a la placa.
+Debe tenerse en cuenta que la correcta ejecución de esta parte del programa no implica su correcto envío por la radio, solo indica que se ha transmitido correctamente a la placa de Arduino. Si en el proceso en el que recibe el mensaje Arduino y lo envía se produce un error lo tendremos que ver indicado en el LED de error que conectemos a la placa.
 
 4. **Establecer conexión con Arduino** - Se requiere Arduino
-   Accederemos a un submenú con las opciones de configuración.
+  
+Accederemos a un submenú con las opciones de configuración.
 
-   Si queremos que se establezca conexión automáticamente ([+info - Librería Serial](https://github.com/aigora/twE105_1920-vitamina_c/wiki/Funciones#librer%C3%ADa-serial)) pulsaremos 0. Si por el contrario queremos conectarnos a un puerto en concreto, tendremos que escribirlo, con las letras COM y seguido (sin espacio) del número de puerto. (Por ejemplo: COM3). Si queremos salir hay que escribir la palabra "salir".
+Si queremos que se establezca conexión automáticamente ([+info - Librería Serial](https://github.com/aigora/twE105_1920-vitamina_c/wiki/Funciones#librer%C3%ADa-serial)) pulsaremos 0. Si por el contrario queremos conectarnos a un puerto en concreto, tendremos que escribirlo, con las letras COM y seguido (sin espacio) del número de puerto. (Por ejemplo: COM3). Si queremos salir hay que escribir la palabra "salir".
 
    Si la conexión se establece correctamente, el programa vuelve al menú principal. Si hay algún error, vuelve al menú para establecer conexión. Ten en cuenta que si no consigues establecer conexión pero decides que quieres encriptar o desencriptar archivos en el ordenador, puedes salir de este menú y seguir usando el programa pero sin as funcionalidades que ofrece el uso de Arduino.
 
