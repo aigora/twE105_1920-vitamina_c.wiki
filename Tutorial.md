@@ -32,7 +32,7 @@ Al pulsar esta opción se saldrá automáticamente del programa.
 
 # Vitamina_C_Complex
 Cabe recordar que esta versión solo funciona en sistemas operativos Windows.
-## Usuario y Contraseña // Bienvenido a Vitamina C
+## Usuario y Contraseña
 El modo de empleo es idéntico al de [Vitamina_C_Simple](https://github.com/aigora/twE105_1920-vitamina_c/wiki/Tutorial#vitamina_c_simple) hasta aquí. 
 Las diferencias las encontramos al llegar al menú de opciones.
 
