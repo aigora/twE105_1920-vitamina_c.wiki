@@ -14,12 +14,12 @@ Esta opción deberá ser la primera en ser ejecutada si no ha utilizado el progr
 [Esta parte está todavía en desarrollo servirá más adelante para mejorar la seguridad y acelerar los procesos para el usuario]
 
 ### Bienvenido a Vitamina C
-El programa continuará ejecutando la introducción a este con el rótulo del programa y le pedirá que introduzca una contraseña que se usará para encriptar/desencriptar el texto que desee, no es necesario que coincida con su contraseña de usuario pero sí se recomienda un uso de 12 caracteres para evitar una encriptación poco eficiente.
+El programa continuará ejecutando la introducción a este con el rótulo del programa.
 
 ## Opciones
 La siguiente pantalla le ofrecerá tres opciones.
 1. **Encriptar un archivo:**
-En este apartado debe leer con cautela las indicaciones, ingresar la ruta del archivo (o el nombre con la terminación correspondiente si el fichero ya se encuentra en la misma carpeta).
+En este apartado debe leer con cautela las indicaciones, ingrese la contraseña que se usará para encriptar/desencriptar el texto que desee, no es necesario que coincida con su contraseña de usuario pero sí se recomienda un uso de 12 caracteres para evitar una encriptación poco eficiente. Posteriormente deberá definir la ruta del archivo (o el nombre con la terminación correspondiente si el fichero ya se encuentra en la misma carpeta).
 Una vez introducido pulsaremos enter y deberán salirnos los respectivos mensajes de confirmación.
 Si todo ha salido bien le pedirá ingresar la ruta del archivo (se da el mismo caso que en el paso anterior) donde desea escribir la encriptación (puede escribir el archivo inicial pero sobrescribirá los datos).
 Por última vez le saldrán los mensajes de confirmación de la tarea y le dará la opción a salir del programa ('N') o continuar pulsando cualquier tecla.
