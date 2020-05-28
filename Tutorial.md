@@ -6,10 +6,11 @@ Nada más ejecutar el .exe el programa nos dará la bienvenida con la pantalla d
 
 Aquí deberá seguir las instrucciones, ingresar usuario y contraseña pulsando la tecla enter para confirmar cada uno de los datos. Tenga en cuenta que a medida que se equivoque deberá esperar cada vez más para volver a intentarlo. 
 
-
 2. **Crear un nuevo usuario:**
 
-Esta opción deberá ser la primera en ser ejecutada si no ha utilizado el programa antes o desea crear un nuevo usuario, le pedirá que ingrese un usuario y la contraseña dos veces a modo de confirmación. Recuerde que para ingresar los respectivos datos debe pulsar la tecla enter una vez haya acabado de escribirlos. 
+Esta opción deberá ser la primera en ser ejecutada si no ha utilizado el programa antes o desea crear un nuevo usuario, le pedirá que ingrese un usuario y la contraseña dos veces a modo de confirmación. Recuerde que para ingresar los respectivos datos debe pulsar la tecla enter una vez haya acabado de escribirlos.
+
+![Inicio](file:///C:/Users/Emanuel%20Filip/Desktop/Imagen%20inicio.jpeg) 
 
 [Esta parte está todavía en desarrollo servirá más adelante para mejorar la seguridad y acelerar los procesos para el usuario]
 
