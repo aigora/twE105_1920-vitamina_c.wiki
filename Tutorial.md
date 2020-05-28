@@ -11,8 +11,6 @@ Aquí deberá seguir las instrucciones, ingresar usuario y contraseña pulsando 
 
 Esta opción deberá ser la primera en ser ejecutada si no ha utilizado el programa antes o desea crear un nuevo usuario, le pedirá que ingrese un usuario y la contraseña dos veces a modo de confirmación. Recuerde que para ingresar los respectivos datos debe pulsar la tecla enter una vez haya acabado de escribirlos. 
 
-![Inicio](file:///C:/Users/Emanuel%20Filip/Desktop/WhatsApp%20Image%202020-05-28%20at%2018.03.59.jpeg)
-
 [Esta parte está todavía en desarrollo servirá más adelante para mejorar la seguridad y acelerar los procesos para el usuario]
 
 ## Opciones
