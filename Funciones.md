@@ -31,4 +31,5 @@ Es una librería capaz de establecer una conexión con un Arduino mediante el pu
 # Librería Gráficos
 Es una librería que permite el uso de pequeños "gráficos" como barras de progreso. En este momento, no están en uso el 100% de las funciones de esta librería.
 Entre las que estás en uso se encuentran las relacionadas con las barras de progreso. Permiten iniciarla, añadirle un título, actualizarla y finalizarla, escribiendo "COMPLETO" junto a la barra o escribiendo de igual modo "INTERRUMPIDO/ERROR".
-La librería estaba enfocada a incorporar todas las funciones relacionadas con mostrar algunos elementos "gráficos" en un fichero separado del programa principal del proyecto.
+Incorpora un "gráfico" que informa sobre un error y dibuja un ordenador con una exclamación en la pantalla y otro "gráfico" a modo de logotipo utilizado como cabecera en la versión Vitamina_C_Complex.
+Los gráficos se crean mediante una cadena de caracteres constante que contiene una lista de caracteres ASCII, muchos de ellos del ASCII extendido, como por ejemplo 176, 177, 178, 219 ó 220, que son diferentes tipos de rectángulos.
