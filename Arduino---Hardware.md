@@ -1,5 +1,3 @@
-_**EL CONTENIDO DE LA PÁGINA TODAVÍA NO HA SIDO DEBIDAMENTE REVISADO**_
-
 Aquí se explica todo lo relacionado con Arduino y el montaje de los componentes del proyecto.
 
 Estos son los componentes utilizados en las pruebas, pero sin embargo, puede que utilices unos componentes diferentes, por lo que asegúrate de utilizar las resistencias adecuadas o de conectar los componentes según lo que indiquen los que utilices, etc.
@@ -14,8 +12,6 @@ Los componentes **mínimos** que necesitarás serán los siguientes:
 * x12 **cables***
 * Lector de **tarjetas SD o microSD**
 * Tarjeta SD o microSD (depende del lector que empleemos).
-[Completar esta sección, faltan cosas]
-
 ..................................................................................
 
 *El tipo de cable depende de del modelo de Arduino que decidamos utilizar y de si utilizamos protoboard o no.
