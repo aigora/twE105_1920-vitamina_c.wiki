@@ -15,3 +15,6 @@ Antes que nada deberá tener disponible el arduino configurado con lector de tar
 
 ## ¿Por qué no se establece la conexión con el puerto serie automáticamente?
 Si bien es cierto que existe la posibilidad de que la conexión se establezca sin necesidad de que el usuario especifique el puerto, esta opción debe seleccionarse desde el menú para establecer la conexión. Pero, ¿por qué?. La respuesta es muy sencilla: el programa utilizado para la conexión automática conecta con el primer puerto serie que encuentra, que no es necesariamente el deseado, por lo que el usuario tiene que tener posibilidad de elegir.
+
+## ¿Tengo un límite a la hora de enviar archivos?
+Efectivamente, el programa solo puede enviar 90 caracteres vía radio (pendiente de optimización).
