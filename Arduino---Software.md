@@ -1,7 +1,3 @@
-_**EL CONTENIDO DE LA PÁGINA TODAVÍA NO HA SIDO DEBIDAMENTE REVISADO**_
-
-_**PÁGINA INCOMPLETA**_
-
 En esta sección se explica el funcionamiento de los programas de Arduino
 
 # Antes de comenzar... ¿Cuál es la forma de los mensajes?
@@ -102,3 +98,5 @@ Si es cierto, significará que el mensaje es nuevo y se procede a su guardado.
 Si es falso solo se advierte que el mensaje es repetido.y no se guarda nada.
 
 
+
+Cada vez que se recibe un mensaje se utilizan funciones de la librería SD para guardar el mensaje.
