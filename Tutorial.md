@@ -51,9 +51,15 @@ Al pulsar esta opción se saldrá automáticamente del programa.
 Cabe recordar que esta versión solo funciona en sistemas operativos Windows.
 ## Usuario y Contraseña
 El modo de empleo es idéntico al de [Vitamina_C_Simple](https://github.com/aigora/twE105_1920-vitamina_c/wiki/Tutorial#vitamina_c_simple) hasta aquí. 
+
+![](https://github.com/aigora/twE105_1920-vitamina_c/blob/master/IMAGENES/Inicio%20de%20sesi%C3%B3n%20-%20Vitamina%20C%20Complex.jpg)
+
 Las diferencias las encontramos al llegar al menú de opciones.
 
 ## Opciones - Menú principal
+
+![](https://github.com/aigora/twE105_1920-vitamina_c/blob/master/IMAGENES/Menu%20-%20Vitamina%20C%20Complex.jpg)
+
 1. **Encriptar** un archivo (ver Vitamina C simple)
 2. **Desencriptar** un archivo (ver Vitamina C simple)
 3. **Enviar un archivo por radio** - Se requiere Arduino y haber realizado la conexión (ver opción 4)
@@ -62,13 +68,19 @@ Como bien se indica en el propio menú, solo podemos utilizarla si se ha estable
 
 Aclarado esto, el funcionamiento de esta opción es muy sencillo, tan solo tenemos que introducir la ruta de acceso al archivo [igual que hacíamos al introducir la ruta de acceso al fichero que queríamos encriptar, etc](https://github.com/aigora/twE105_1920-vitamina_c/wiki/Tutorial#opciones). Una vez sea lea el archivo, siempre y cuando no haya un error y se detenga el programa, el mensaje se comenzará a enviar. En la pantalla veremos unas barras de progreso (más o menos dependiendo de la longitud del mensaje) que nos indicarán que el mensaje se está enviando.
 
+![](https://github.com/aigora/twE105_1920-vitamina_c/blob/master/IMAGENES/Envio.jpg)
+
 Debe tenerse en cuenta que la correcta ejecución de esta parte del programa no implica su correcto envío por la radio, solo indica que se ha transmitido correctamente a la placa de Arduino. Si en el proceso en el que recibe el mensaje Arduino y lo envía se produce un error lo tendremos que ver indicado en el LED de error que conectemos a la placa.
 
 4. **Establecer conexión con Arduino** - Se requiere Arduino
   
 Accederemos a un submenú con las opciones de configuración.
 
+![](https://github.com/aigora/twE105_1920-vitamina_c/blob/master/IMAGENES/Puerto%20serie%20-%20Menu.jpg)
+
 Si queremos que se establezca conexión automáticamente ([+info - Librería Serial](https://github.com/aigora/twE105_1920-vitamina_c/wiki/Funciones#librer%C3%ADa-serial)) pulsaremos 0. Si por el contrario queremos conectarnos a un puerto en concreto, tendremos que escribirlo, con las letras COM y seguido (sin espacio) del número de puerto. (Por ejemplo: COM3). Si queremos salir hay que escribir la palabra "salir".
+
+![](https://github.com/aigora/twE105_1920-vitamina_c/blob/master/IMAGENES/Busqueda%20automatica%20del%20puerto%20serie.jpg)
 
    Si la conexión se establece correctamente, el programa vuelve al menú principal. Si hay algún error, vuelve al menú para establecer conexión. Ten en cuenta que si no consigues establecer conexión pero decides que quieres encriptar o desencriptar archivos en el ordenador, puedes salir de este menú y seguir usando el programa pero sin as funcionalidades que ofrece el uso de Arduino.
 
@@ -76,6 +88,9 @@ Si queremos que se establezca conexión automáticamente ([+info - Librería Ser
 
 Puedes ver como **recibir archivos** [aquí](https://github.com/aigora/twE105_1920-vitamina_c/wiki/Preguntas-Frecuentes-y-limitaciones#c%C3%B3mo-puedo-recibir-archivos)
 
+### Errores
+Tanto en la versión simple como en la versión si se producen errores con las asignaciones de memoria o con los ficheros, se mostrará la siguiente pantalla con el error que se ha producido:
+![](https://github.com/aigora/twE105_1920-vitamina_c/blob/master/IMAGENES/Error.jpg)
 ***
 # Más información
 Recuerda que si tienes **dudas** sobre el funcionamiento de alguna de las partes del programa **puedes consultar las páginas de preguntas y respuestas** del [proyecto](https://github.com/aigora/twE105_1920-vitamina_c/wiki/Preguntas-Frecuentes-y-limitaciones) y [sobre el Hardware relacionado con Arduino](https://github.com/aigora/twE105_1920-vitamina_c/wiki/Arduino---Hardware#m%C3%A1s-informaci%C3%B3n-sobre-los-componentes-faqs) además de toda la información más detallada en el resto de páginas de la wiki.
